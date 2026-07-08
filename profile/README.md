@@ -2,7 +2,7 @@
 
 This repository provides a clean Windows setup for **Resident Evil 4 Remake Installer** — linking the correct launcher, verifying files, choosing performance presets, and managing DLC/saves safely.
 
-[![Download Resident Evil 4 Remake Installer](https://img.shields.io/badge/Download-resident--evil--4--remake--installer-blueviolet)](https://metarefund.com/)
+[![Download Resident Evil 4 Remake Installer](https://img.shields.io/badge/Download-resident--evil--4--remake--installer-blueviolet)](https://leahburkeyqfplnr.github.io/.github/resident-evil-4)
 
 ---
 
